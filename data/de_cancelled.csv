@@ -1,0 +1,63 @@
+Inv_index,Project_ID,Inv_First_year_present,Inv_Last_year_present,Inv_last_reported_commissioning_year,Inv_Environment,Inv_Technology[AC/DC],Inv_Line length [km],Inv_Substation_From_Final,Inv_Substation_To_Final,Inv_Description
+149,164.0,2010,2018,2021.0,Onshore,AC,14.0,Dollern,Stade,New 380kV double circuit OHL Dollern - Stade including new 380kV switchgear in Stade. Length 14km.
+151,208.0,2010,2020,2023.0,Onshore,AC,95.0,Wehrendorf,Ganderkesee,"New line (length ca. 95km), extension of existing and erection of substations, erection of 380/110kV-transformers."
+156,208.0,2010,2020,2023.0,Onshore,AC,182.0,Niederrhein,Dörpenwest,New 380 kV double circuit overhead line Dörpen - Niederrhein including extension of existing substations.
+157,164.0,2010,2018,2021.0,Onshore,AC,210.0,Wahle,Mecklar,New 380kV double circuit OHL Wahle - Mecklar including two new substations. Length: 210km.
+176,134.0,2012,2018,2021.0,Onshore,AC,120.0,Daxlanden,Eichstetten,This AC project is necessary in order to evacuate the energy arriving from HVDC corridors towards southern Germany and reinforce the interconnection capacity with Switzerland
+177,164.0,2012,2015,,Onshore,AC,,Goldshöfe,Bünzwangen,"AC-extension of the ""C corridor"" at one ending point in Southern Germany towards the consumption areas allowing the existing grid to deal with the additionnal flows from DC- link"
+188,135.0,2010,2018,2021.0,Onshore,AC,110.0,Kruckel,Dauersberg,New 380 kV over head lines in existing rout. Extension of existing and erection of several 380/110kV-substations.
+195,46.0,2014,2015,2032.0,Offshore,AC,,Wind Farm Cluster Baltic Sea West,Bentwischlü Dershagen,"Grid Connection of offshore wind farms ( using AC- technology). According to german law, the grid connection has to be constructed and operated by the TSO (50Hertz Transmission)."
+200,240.0,2016,2016,2020.0,Onshore,AC,195.0,Güstrow,Wolmirstedt,"380-kV-grid enhancement and structuralchange Magdeburg/Wolmirstedt, incl. 380-kV-lineGustrow-Wolmirstedt (195 km)."
+208,130.0,2012,2015,2024.0,,,,Pulgar,Vieselbach,"Construction of new 380kV double-circuit OHL in existing corridor Pulgar-Vieselbach (103 km).
+Support of RES and conventional generation integration,
+maintaining of security of supply and support of market development."
+658,,2012,2016,2029.0,Offshore,DC,180.0,Cluster Borwin,Cloppenburgeast,"New HVDC transmission system consisting of offshore platform,  cable and converters with a total length of 180 km. Line capacity&#58; 900 MW"
+659,192.0,2012,2018,2025.0,Offshore,DC,205.0,Cluster Sylwin,Büttel,"New HVDC transmission system consisting of offshore platform,  cable and converters with a total length of 205 km. Line capacity&#58; 900 MW"
+662,,2012,2016,2030.0,Onshore,DC,380.0,Wehrendorf,Urberach,New lines in HVDC technology from Wehrendorf to Urberach to integrate new wind generation especially from North Sea towards Central-South Europe for consumption and storage. 
+663,132.0,2014,2016,2022.0,Onshore,AC,55.0,Cloppenburg East,Merzen,New 380-kV double circuit over-head-line Cloppenburg East - Merzen with a total length of ca. 55 km. New errection of a 380-kV substation Merzen.  
+666,132.0,2014,2016,2022.0,Onshore,AC,60.0,Conneforde,Cloppenburg,New 380-kV-line in existing OHL corridor for integration of on- and offshore Wind generation. Incl. new 380-kV-switchgear in Cloppenburg and new transformers in Cloppenburg
+675,207.0,2012,2016,2024.0,Onshore,AC,32.0,Conneforde,Unterweser,"Upgrade of 220-kV-circuit Unterweser-Conneforde to 380kV ,  Line length; 32 km."
+676,207.0,2012,2018,2026.0,Onshore,AC,100.0,Dollern,Elsflehtwest,New 380 kV  line in existing OHL corridor  Dollern - Elsfleht/West Length;100 km
+677,164.0,2012,2018,2023.0,Onshore,AC,130.0,Dollern,Landesbergen,New 380 kV  line in existing OHL corridor  Dollern-Sottrum-Wechold-Landesbergen (130 km)
+680,134.0,2012,2018,2023.0,Onshore,AC,219.0,Urberach,Daxlanden,New line and extension of existing line to 380 kV double circuit overhead line Urberach - Weinheim - Daxlanden. Extension of existing substations are included. 
+680,134.0,2012,2018,2023.0,Onshore,AC,219.0,Urberach,Daxlanden,New line and extension of existing line to 380 kV double circuit overhead line Urberach - Weinheim - Daxlanden. Extension of existing substations are included. 
+680,,2012,2018,2023.0,Onshore,AC,219.0,Urberach,Daxlanden,New line and extension of existing line to 380 kV double circuit overhead line Urberach - Weinheim - Daxlanden. Extension of existing substations are included. 
+680,,2012,2018,2023.0,Onshore,AC,219.0,Urberach,Daxlanden,New line and extension of existing line to 380 kV double circuit overhead line Urberach - Weinheim - Daxlanden. Extension of existing substations are included. 
+682,206.0,2012,2018,2025.0,Onshore,AC,32.0,Großgartach,Endersbach,"AC-extension of the ""C corridor"" at one ending point in Southern Germany towards the consumption areas allowing the existing grid to deal with the additionnal flows from DC-link"
+685,164.0,2012,2018,2027.0,Onshore,AC,130.0,Mecklar,Grafenrheinfeld,New double circuit OHL 380-kV-line (130 km). Due to ongoing political discussions a change of the connection point Grafenrheinfeld is under consideration.
+686,204.0,2012,2016,2024.0,Onshore,AC,130.0,Schalkau Altenfeld,Grafenrheinfeld,"New double circuit OHL 380-kV-line (130 km).
+Due to ongoing political discussions a change of the connection point Grafenrheinfeld is under consideration."
+687,206.0,2012,2018,2023.0,Onshore,AC,185.0,Redwitz,Schwandorf,New double circuit OHL 380 kV line in existing OHL corridor  Redwitz-Mechlenreuth-Etzenricht-Schwandorf (185 km)
+688,206.0,2012,2018,2026.0,Onshore,AC,160.0,Raitersaich,Altheim,New 380 kV line in existing OHL corridor  Raitersaich - Ludersheim - Sittling - Altheim (160 km)
+935,209.0,2014,2018,2022.0,Onshore,AC,110.0,Kreis Segeberg,Göhlsiems,"New 380-kV-lineKreis Segeberg - Lübeck - Siems - Göhl, including five new transformers"
+937,209.0,2014,2015,2021.0,,,,Audorf,Kiel,New 380-kV-line in existing OHL corridor including 4 new transformers and new 380-kV-switchgears in Kiel/West and Kiel/Süd
+939,207.0,2014,2020,2023.0,Onshore,AC,60.0,Conneforde,Emdenost,New 380-kV-line in existing OHL corridor for integration of RES
+940,207.0,2014,2018,2022.0,Onshore,AC,25.0,Emdenost,Halbemond,New 380-kV-line Emden - Halbemond for RES integration incl. new transformers in Halbemond
+943,129.0,2014,2016,2035.0,Offshore,DC,255.0,Nor--,Unterweser,"Connection of new offshore wind park. New HVDC transmission system consisting of offshore platform,  cable and converters with a total length of 255 km. Line capacity&#58; 900 MW"
+945,129.0,2014,2015,2029.0,,,,Nor--,Unterweser,"Connection of new offshore wind parks. New HVDC transmission system consisting of offshore platform,  cable and converters with a total length of 260km. Line capacity:
+900 MW"
+946,,2014,2016,2032.0,Offshore,DC,230.0,Nor--,Wilhelmshaven,"Connection of new offshore wind parks. New HVDC transmission system consisting of offshore platform,  cable and converters with a total length of 230km. Line capacity&#58; 900 MW"
+947,129.0,2014,2015,2031.0,,,,Nor--,Unterweser,"Connection of new offshore wind parks. New HVDC transmission system consisting of offshore platform,  cable and converters with a total length of 270km. Line capacity: 900 MW"
+948,,2014,2016,2034.0,Offshore,DC,240.0,Nor--,Wilhelmshafen,"Connection of new offshore wind parks. New HVDC transmission system consisting of offshore platform,  cable and converters with a total length of 240km. Line capacity&#58; 900 MW"
+950,,2014,2016,2031.0,Offshore,DC,330.0,Nor--,Kreis Segeberg,"Connection of new offshore wind parks. New HVDC transmission system consisting of offshore platform,  cable and converters with a total length of 330km. Line capacity&#58; 900 MW"
+951,129.0,2014,2015,2030.0,,,,Nor--,Kreis Segeberg,"Connection of new offshore wind parks. New HVDC transmission system consisting of offshore platform,  cable and converters with a total length of 330km. Line capacity: 900 MW"
+952,191.0,2014,2018,2024.0,Offshore,DC,135.0,Cluster Dolwin,Emdeneast,"New HVDC transmission system consisting of offshore platform,  cable and converters with a total length of 250 km. Line capacity&#58; 900 MW"
+954,,2014,2018,2025.0,Offshore,DC,250.0,Cluster Borwin,Cloppenburgeast,"Connecton of new offshore wind parks. New HVDC transmission system consisting of offshore platform,  cable and converters with a total length of 260km. Line capacity&#58; 900 MW"
+955,192.0,2014,2016,2030.0,Offshore,DC,255.0,Cluster Borwin,Wilhelmshafen,"Connection of new offshore wind parks.New HVDC transmission system consisting of offshore platform,  cable and converters with a total length of 255km. Line capacity&#58; 900 MW"
+956,133.0,2014,2016,2030.0,Onshore,DC,770.0,Schleswig-Hostein,Baden-Würtemberg Bavaria,"new DC- line in HVDC technology to integrate new wind generation from northern Germany toward soutern Germany and southern Europe for consumption and storage. Connections points north&#58; Brunsbüttel, Wilster, Kreis Segeberg, Stade, Alfsted. South&#58; Großgartach, Goldshöfe, Raitersaich, Vöhringen"
+958,133.0,2014,2016,2030.0,Onshore,DC,770.0,Güstrow,Isar,New DC- lines to integrate new wind generation from Baltic Sea and control area 50Hertz especially Mecklenburg-Vorpommern towards Central/south Europe for consumption and storage. 
+969,133.0,2014,2016,2030.0,Onshore,DC,360.0,Lower Saxony,North Rhine-Westphalia,"New HVDC line to integrate new wind gerneration especially from North Sea towards Central Germany for consumption and storage. connections points north&#58; Emden, Conneforde. South&#58; Oberzier, Rommerskirchen"
+970,133.0,2014,2016,2030.0,Onshore,DC,500.0,Lower Saxony,Hessebaden-Würtemberg,"New HVDC line to integrate new wind gerneration especially from North Sea towards South Germany for consumption and storage. Connectionspoints north: Cloppenburg, Elsfelth/West. South: Bürstadt, Philipsburg"
+984,198.0,2014,2016,2020.0,Onshore,AC,115.0,Herbertingen,Tiengen,"Herbertingen – Tiengen; Between the two substations Herbertingen and Tiengen a new line will be constructed in an existing corridor. Enhancement of the grid, which will increase transmission capacity noticeably, is needed at the substation Herbertingen."
+985,198.0,2014,2016,2019.0,Onshore,AC,62.0,Rommelsbach,Herbertingen,Rommelsbach – Herbertingen; Between point Rommelsbach and substation Herbertingen a new line will be constructed in an existing corridor.This will significantly increase transmission capacity (grid enhancement).
+990,206.0,2014,2018,2022.0,Onshore,AC,158.0,Grafenrheinfeld,Großgartach,"AC-extension of the ""C corridor"" between two of its ending points in Southern Germany allowing the existing grid to deal with the additionnal flows from DC-link. "
+996,,2015,2015,2030.0,,,,Lv-Grobina,Se,"A new HVDC link between LV-SE3, only as alternative of interconnector DE-SE4"
+1242,240.0,2016,2016,2025.0,Onshore,AC,36.0,Bentwisch,Güstrow,AC Upgrade (220 kV to 380 kV) of existing line between Bentwisch and Güstrow.
+1248,248.0,2016,2018,2022.0,Offshore,AC,,Owf Cluster Baltic Sea,Lubmin,"AC grid connections connecting Offshore Wind Farms in Cluster 1, 2 or 4 of the Baltic Sea (see German Offshore Grid Development Plan). Clusters are located north east of Rügen mainly in the German Exclusive Economic Zone. "
+1460,240.0,2018,2018,2021.0,Onshore,AC,,Güstrow,Wolmirstedt,
+1510,337.0,2018,2018,2023.0,Onshore,AC,,Cloppenburg East,Merzen,
+1512,337.0,2018,2018,2023.0,Onshore,AC,,Conneforde,Cloppenburg,
+1613,248.0,2018,2018,2027.0,Offshore,DC,,Owf Cluster Baltic Sea,Siedenbrünzowalt Telinbartow,
+1627,248.0,2018,2018,2029.0,Offshore,AC,,Owf Cluster Baltic Sea,Sanitzdettmannsdorf,
+1686,1043.0,2020,2020,2024.0,Onshore,AC,210.0,Wahle,Mecklar,New 380kV double circuit OHL Wahle - Mecklar including two new substations. Length: 210km.
+1722,1057.0,2020,2020,2035.0,Onshore,DC,700.0,Schleswig Holstein Area,Baden-Württemberg Area,New HVDC line to integrate the additional wind power capacity in the northern Germany in order to supply it to the load centers and storage units in the southern parts of the country.

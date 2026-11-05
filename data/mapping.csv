@@ -1,0 +1,56 @@
+inv,registry,outcome,confidence,note
+149,bbplg_7,operating,high,Section Stade West - Dollern in operation
+151,enlag_2,operating,high,
+156,enlag_5,advanced,high,157 of 181 km completed
+157,enlag_6,operating,high,Same line as 1686
+176,bbplg_21,advanced,high,
+177,enlag_24,removed,high,Removed from the law in 2015
+188,enlag_19,advanced,high,
+195,,offshore_not_traced,,Registry reports offshore links only in aggregate
+200,bbplg_39,advanced,high,Same line as 1460
+208,bbplg_13,operating,high,
+658,,offshore_not_traced,,
+659,,offshore_not_traced,,
+662,,no_match,,Early HVDC concept with no matching registry project
+663,bbplg_6,advanced,high,Southern sections under construction; same line as 1510
+666,bbplg_6,operating,medium,Sections up to the Cloppenburg area in operation; same line as 1512
+675,bbplg_54,advanced,high,
+676,bbplg_38,permitting,high,
+677,bbplg_7,advanced,high,Sections from Dollern to Landesbergen in operation or under construction
+680,bbplg_19,advanced,high,
+682,bbplg_22,permitting,high,
+685,bbplg_17,permitting,high,
+686,,no_match,,Altenfeld or Schalkau - Grafenrheinfeld not in the registry
+687,bbplg_18,advanced,high,
+688,bbplg_41,permitting,high,
+935,bbplg_42,advanced,high,
+937,,no_match,,Audorf - Kiel not in the registry
+939,bbplg_34,operating,high,
+940,bbplg_37,removed,high,Removed from the law in 2022
+943,,offshore_not_traced,,
+945,,offshore_not_traced,,
+946,,offshore_not_traced,,
+947,,offshore_not_traced,,
+948,,offshore_not_traced,,
+950,,offshore_not_traced,,
+951,,offshore_not_traced,,
+952,,offshore_not_traced,,
+954,,offshore_not_traced,,
+955,,offshore_not_traced,,
+956,bbplg_3,advanced,medium,HVDC concept northern Germany to Baden-Wuerttemberg; SuedLink as successor; same line as 1722
+958,bbplg_5a,advanced,medium,HVDC concept Guestrow - Isar; SuedOstLink+ as successor
+969,bbplg_1,advanced,medium,HVDC concept Lower Saxony - North Rhine-Westphalia; A-Nord as successor
+970,bbplg_82,permitting,low,HVDC concept Lower Saxony - Hesse; Rhein-Main-Link as possible successor
+984,bbplg_23,permitting,high,
+985,bbplg_24,operating,high,
+990,bbplg_20,advanced,high,
+996,,not_german,,Latvia - Sweden link with a German label in the panel
+1242,bbplg_52,permitting,high,Section Guestrow - Bentwisch in permitting
+1248,,offshore_not_traced,,
+1460,bbplg_39,advanced,high,Same line as 200
+1510,bbplg_6,advanced,high,Same line as 663
+1512,bbplg_6,operating,medium,Same line as 666
+1613,,offshore_not_traced,,
+1627,,offshore_not_traced,,
+1686,enlag_6,operating,high,Same line as 157
+1722,bbplg_3,advanced,high,SuedLink; same line as 956

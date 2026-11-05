@@ -1,0 +1,41 @@
+{
+  "investments": 55,
+  "by_outcome": {
+    "operating": 9,
+    "advanced": 17,
+    "permitting": 7,
+    "removed": 2,
+    "no_match": 3,
+    "offshore_not_traced": 16,
+    "not_german": 1
+  },
+  "onshore_traced": 38,
+  "alive_in_national_process": 33,
+  "alive_share_of_onshore": 0.868,
+  "operating_or_advanced_share_of_onshore": 0.684,
+  "removed_or_no_match_share_of_onshore": 0.132,
+  "low_or_medium_confidence": 6,
+  "alive_high_confidence_only": 27,
+  "same_line_pairs": [
+    [
+      157,
+      1686
+    ],
+    [
+      200,
+      1460
+    ],
+    [
+      663,
+      1510
+    ],
+    [
+      666,
+      1512
+    ],
+    [
+      956,
+      1722
+    ]
+  ]
+}
