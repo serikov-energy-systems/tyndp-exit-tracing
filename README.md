@@ -48,3 +48,5 @@ Limits:
 `python scripts/run.py`, `pytest`. Inputs in `data/`: `de_cancelled.csv` from the panel at
 https://github.com/damianoalessi/transmission-timeline (MIT License, `Results/07.xlsx`), `registry.csv` parsed
 from the register pages and `mapping.csv` with the coding.
+
+Code: MIT licence. Data keep the licences of their sources.
